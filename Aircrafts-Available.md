@@ -1,4 +1,4 @@
-# FGMEMBERS: FligthGear Aircrafts Available
+# FGMEMBERS: FlightGear Aircrafts Available
 |               |               |       | 
 | -------------  |-------------| -----| 
 | **14bis** <br> <img src="https://github.com/FGMEMBERS/14bis/blob/master/thumbnail.jpg" width="171"> <br> [Development](https://github.com/FGMEMBERS/14bis) <br> [Releases](https://github.com/FGMEMBERS/14bis/releases) | **21** <br> <img src="https://github.com/FGMEMBERS/21/blob/master/thumbnail.jpg" width="171"> <br> [Development](https://github.com/FGMEMBERS/21) <br> [Releases](https://github.com/FGMEMBERS/21/releases) | **707** <br> <img src="https://github.com/FGMEMBERS/707/blob/master/thumbnail.jpg" width="171"> <br> [Development](https://github.com/FGMEMBERS/707) <br> [Releases](https://github.com/FGMEMBERS/707/releases) | 
