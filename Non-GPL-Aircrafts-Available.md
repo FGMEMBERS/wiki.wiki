@@ -1,4 +1,4 @@
-# FGMEMBERS-NONGPL: FligthGear Non GPL Aircrafts Available
+# FGMEMBERS-NONGPL: FlightGear Non GPL Aircrafts Available
 |               |               |       |
 | -------------  |-------------| -----|
 | **747-123-SCA** <br> <img src="https://github.com/FGMEMBERS-NONGPL/747-123-SCA/blob/master/thumbnail.jpg" width="171"> <br> [Development](https://github.com/FGMEMBERS-NONGPL/747-123-SCA) <br> [Releases](https://github.com/FGMEMBERS-NONGPL/747-123-SCA/releases) | **A-1H** <br> <img src="https://github.com/FGMEMBERS-NONGPL/A-1H/blob/master/thumbnail.jpg" width="171"> <br> [Development](https://github.com/FGMEMBERS-NONGPL/A-1H) <br> [Releases](https://github.com/FGMEMBERS-NONGPL/A-1H/releases) | **A-29B** <br> <img src="https://github.com/FGMEMBERS-NONGPL/A-29B/blob/master/thumbnail.jpg" width="171"> <br> [Development](https://github.com/FGMEMBERS-NONGPL/A-29B) <br> [Releases](https://github.com/FGMEMBERS-NONGPL/A-29B/releases) | 
